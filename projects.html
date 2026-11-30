@@ -1,26 +1,41 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Carter Gaming Hub community projects.">
     <title>Projects | Carter Gaming Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>Carter Gaming Hub</h1>
-        <p>My Gaming Community Projects</p>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="projects.html">Projects</a>
-            <a href="about.html">About / Contact</a>
+    <header>
+        <a class="site-logo" href="index.html">Carter Gaming Hub</a>
+
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="main-navigation">
+            ☰
+        </button>
+
+        <nav id="main-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html" aria-current="page">Community &amp; Work</a></li>
+                <li><a href="about.html">About / Contact</a></li>
+            </ul>
         </nav>
     </header>
 
     <main>
-        <section>
-            <h2>My Projects</h2>
+        <section class="container hero">
+            <h1>My Gaming Community Projects</h1>
+
             <p>
                 I run a Discord gaming community for players who enjoy
                 Madden NFL and NBA 2K. My goal is to bring gamers together
@@ -28,47 +43,63 @@
             </p>
         </section>
 
-        <section>
-            <h2>Madden NFL Community</h2>
-            <p>
-                This part of the community is for football gaming fans.
-                Members can discuss teams, share strategies, organize
-                matches, and compete against other players.
-            </p>
-            <h3>Community Activities</h3>
-            <ul>
-                <li>Online Madden matchups</li>
-                <li>Team-building and gameplay strategies</li>
-                <li>Friendly leagues and competitions</li>
-            </ul>
+        <section class="container">
+            <div class="card-container">
+
+                <article class="card">
+                    <h2>Madden NFL Community</h2>
+
+                    <p>
+                        This part of the community is for football gaming fans.
+                        Members can discuss teams, share strategies, organize
+                        matches, and compete against other players.
+                    </p>
+
+                    <h3>Community Activities</h3>
+
+                    <ul>
+                        <li>Online Madden matchups</li>
+                        <li>Team-building and gameplay strategies</li>
+                        <li>Friendly leagues and competitions</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h2>NBA 2K Community</h2>
+
+                    <p>
+                        NBA 2K players can find teammates, discuss builds,
+                        share highlights, and organize games with other members.
+                    </p>
+
+                    <h3>Community Activities</h3>
+
+                    <ul>
+                        <li>Finding teammates</li>
+                        <li>Sharing player builds and tips</li>
+                        <li>Organizing friendly tournaments</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h2>Discord Community Events</h2>
+
+                    <p>
+                        I want to create a welcoming place where members can
+                        meet other gamers, participate in events, and improve
+                        their skills together.
+                    </p>
+                </article>
+
+            </div>
         </section>
 
-        <section>
-            <h2>NBA 2K Community</h2>
-            <p>
-                NBA 2K players can find teammates, discuss builds,
-                share highlights, and organize games with other members.
-            </p>
-            <h3>Community Activities</h3>
-            <ul>
-                <li>Finding teammates</li>
-                <li>Sharing player builds and tips</li>
-                <li>Organizing friendly tournaments</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Discord Community Events</h2>
-            <p>
-                I want to create a welcoming place where members can
-                meet other gamers, participate in events, and improve
-                their skills together.
-            </p>
-        </section>
     </main>
 
     <footer>
         <p>&copy; 2026 Robert Joseph Carter | Carter Gaming Hub</p>
     </footer>
+
 </body>
 </html>
+
