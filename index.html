@@ -1,17 +1,31 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Carter Gaming Hub - Connect with Madden NFL and NBA 2K players.">
     <title>Home | Carter Gaming Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+
     <header>
-        <nav aria-label="Main navigation">
-            <a href="index.html">Carter Gaming Hub</a>
+        <a class="site-logo" href="index.html">Carter Gaming Hub</a>
+
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="main-navigation">
+            ☰
+        </button>
+
+        <nav id="main-navigation" aria-label="Main navigation">
             <ul>
-                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="projects.html">Community &amp; Work</a></li>
                 <li><a href="about.html">About / Contact</a></li>
             </ul>
@@ -19,64 +33,88 @@
     </header>
 
     <main>
-       <section class="container">
-    
-</section> 
-        <section>
+        <section class="hero container">
             <h1>Welcome to Carter Gaming Hub</h1>
             <h2>Madden NFL, NBA 2K, and Gaming Community</h2>
+
             <p>
                 My name is Robert Joseph Carter. I enjoy bringing
                 Madden and NBA 2K players together through my
                 Discord gaming community.
             </p>
+
             <p>
                 Connect with other gamers, share highlights,
                 discuss strategies, and compete with the community.
             </p>
-            <a href="projects.html">Explore the Community</a>
+
+            <a class="button" href="projects.html">
+                Explore the Community
+            </a>
         </section>
 
-        <section>
+        <section class="container">
             <h2>What We Play</h2>
 
-            <article>
-                <h3>Madden NFL</h3>
-                <p>Discuss football strategies, franchise mode,
-                   rosters, and competitive matchups.</p>
-            </article>
+            <div class="card-container">
+                <article class="card">
+                    <h3>Madden NFL</h3>
+                    <p>
+                        Discuss football strategies, franchise mode,
+                        rosters, and competitive matchups.
+                    </p>
+                </article>
 
-            <article>
-                <h3>NBA 2K</h3>
-                <p>Talk basketball, player builds, MyCAREER,
-                   MyTEAM, and online games.</p>
-            </article>
+                <article class="card">
+                    <h3>NBA 2K</h3>
+                    <p>
+                        Talk basketball, player builds, MyCAREER,
+                        MyTEAM, and online games.
+                    </p>
+                </article>
 
-            <article>
-                <h3>Community Tournaments</h3>
-                <p>Plan gaming nights, friendly competitions,
-                   and community challenges.</p>
-            </article>
+                <article class="card">
+                    <h3>Community Tournaments</h3>
+                    <p>
+                        Plan gaming nights, friendly competitions,
+                        and community challenges.
+                    </p>
+                </article>
+            </div>
         </section>
+
         <section class="container">
-    <h2 id="main-heading">My Website Wireframes</h2>
+            <h2 id="main-heading">My Website Wireframes</h2>
 
-    <p>
-        These wireframes show the planned layouts
-        for my Home, Projects, and About/Contact pages.
-        They also include my color palette and Google Font choices.
-    </p>
+            <p>
+                These wireframes show the planned layouts
+                for my Home, Projects, and About/Contact pages.
+            </p>
 
-    <img
-        src="wireframes.png"
-        alt="Home, Projects, and About website wireframes"
-        class="wireframe-image"
-    >
-</section>
+            <img
+                src="wireframes.png"
+                alt="Home, Projects, and About website wireframes"
+                class="wireframe-image">
+        </section>
+
+        <!-- Bonus JavaScript API interaction -->
+        <section class="container">
+            <h2>GitHub Profile</h2>
+            <p>
+                Check out my GitHub profile and coding activity.
+                This information loads from the GitHub API.
+            </p>
+
+            <div id="github-profile" class="card" aria-live="polite">
+                <p>Loading GitHub profile...</p>
+            </div>
+        </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Robert Joseph Carter.</p>
+        <p>&copy; 2026 Robert Joseph Carter | Carter Gaming Hub</p>
     </footer>
+
 </body>
 </html>
+
